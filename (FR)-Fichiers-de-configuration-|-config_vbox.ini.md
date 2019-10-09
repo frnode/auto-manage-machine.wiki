@@ -6,11 +6,18 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 | Paramètre             | Description                         |
 |-----------------------|-------------------------------------|
 | **[machine]**         |                                     |
-| memory_balloon_size   | Ballon de mémoire. Voir [ici](http://www.vfrank.org/2013/09/18/understanding-vmware-ballooning/)           |
-| cpu_execution_cap     | Seuil maximal en pourcentage d'utilisation d'un processeur                                                               |
-| ova                                                          	| Debian98_64_08102019.ova,                                         	|
-| ova_appliance_name                                           	| Debian98_64_08102019,                                             	|
-| network_attachement_type                                     	| 2,                                                                	|
+| memory_balloon_size   | Ballon de mémoire `(en mégaoctets)`. Voir [ici](http://www.vfrank.org/2013/09/18/understanding-vmware-ballooning/)|
+| cpu_execution_cap     | Seuil maximal en pourcentage d'utilisation du processeur `(0-100)`|
+| ova                                                          	| Fichier modèle (doit être présent dans le dossier `automanagemachine/data/ova`. Par exemple: `Modèle.ova`|
+| ova_appliance_name                                           	| Nom du modèle, défini à l'export du modèle `.OVA`                                             	|
+| network_attachement_type| Type d'adaptateur réseau 
+||`0` = Pas d'adaptateur|
+||`1` = NAT|
+||`2` = Ponté|
+||`3` = Interne|
+||`4` = Hôte seulement|
+||`5` = Générique|
+||`6` = Réseau NAT|
 | network_attachement_slot                                     	| 0,                                                                	|
 | network_bridged_interface                                    	| default,                                                          	|
 | network_internal_network                                     	| intnet,                                                           	|
