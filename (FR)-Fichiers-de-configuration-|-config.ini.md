@@ -3,16 +3,17 @@
 
 | Paramètre             | Description	        |
 |----------------------	|----------------------	|
-| **[app]**             | -                     |
-| name                 	| auto-manage-machine, 	|
-| version              	| 0.1                  	|
-| machine              	|                      	|
-| virtual_environment  	| vbox,                	|
-| os                   	| Debian_64,           	|
-| name                 	| test-machine,        	|
-| virtual_memory       	| 2048,                	|
-| cpu                  	| 2,                   	|
-| hard_drive_gb        	| 10,                  	|
+| **[app]**             |                       |
+| name                 	| Nom de l'application  |
+| version              	| Version de l'application |
+| **[machine]**         |                      	|
+| virtual_environment  	| Plateforme utilisée pour déployer la machine:|
+|                       | [vbox](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pr%C3%A9-requis-%7C-Virtualbox)|
+| os                   	| Système d'exploitation|
+| name                 	| Nom de la machine     |
+| virtual_memory       	| Mémoire vive          |
+| cpu                  	| Nombre de CPU         |
+| hard_drive_gb        	| Taille du disque dur  |
 | script_copy_to_guest 	| deb_demo.py,         	|
 | script_copy_dest     	| /tmp,                	|
 | command              	| /usr/bin/python3.5,  	|
