@@ -1,4 +1,6 @@
 # config.ini
+_Permet la configuration générale de l'application._
+
 ## Paramètres détaillés
 
 | Paramètre             | Description	        |
