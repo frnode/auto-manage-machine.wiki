@@ -14,7 +14,7 @@
   * **Windows**: `pip3 install -r requirements_win.txt`
   * **Autres**: `pip3 install -r requirements_linux.txt`
 
-* Pour finir, lancer le programme: `python3 automanagemachine/run.py`
+* Pour finir, lancer le programme: `python3 run.py`
 
 ***
 
