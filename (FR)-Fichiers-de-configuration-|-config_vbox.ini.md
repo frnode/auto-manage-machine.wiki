@@ -10,7 +10,7 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 | cpu_execution_cap     | Seuil maximal en pourcentage d'utilisation du processeur `(0-100)`|
 | ova                                                          	| Fichier modèle (doit être présent dans le dossier `automanagemachine/data/ova`. Par exemple: `Modèle.ova`|
 | ova_appliance_name                                           	| Nom du modèle, défini à l'export du modèle `.OVA`                                             	|
-| network_attachement_type| Type d'adaptateur réseau: 
+| **network_attachement_type**| Type d'adaptateur réseau: 
 ||`0` = Pas d'adaptateur|
 ||`1` = NAT|
 ||`2` = Ponté|
@@ -23,12 +23,11 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 | network_internal_network                                     	| intnet,                                                           	|
 | network_host_only_interface                                  	| ,                                                                 	|
 | network_host_only_interface_enable_type                      	| 1,                                                                	|
-| network_host_only_interface_static_ip      	| 192.80.1.1,|
-|_config_ip_address||
-| network_host_only_interface_static_ip    	| 255.255.0.0|
-|_config_network_mask||
-| network_host_only_interface_static_ip_config_v6_ip_address   	| ,        |
-| network_host_only_interface_static_ip_config_v6_network_mask 	| ,        |
+| network_host_only_interface_static_ip      	||
+|__config_ip_address_|192.80.1.1|
+|__config_network_mask_| 255.255.0.0|
+|__config_v6_ip_address_   	| ,        |
+|__static_ip_config_v6_network_mask_ 	| ,        |
 | network_host_only_interface_dhcp_enable| 1,                 |
 | network_host_only_interface_dhcp_ip_address 192.80.1.2,    |
 | network_host_only_interface_dhcp_network_mask| 255.255.0.0,   |
