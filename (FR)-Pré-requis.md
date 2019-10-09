@@ -7,4 +7,4 @@ Si vous rencontrez un problème sous d'autres configurations, vous pouvez le rap
 
 ***
 
-_Page suivante : [[#|]]_
+_Page suivante : [[Fichiers de configurations|https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichiers-de-configuration]]_
