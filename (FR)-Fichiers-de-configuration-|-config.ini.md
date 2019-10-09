@@ -14,8 +14,7 @@
 | virtual_memory       	| Mémoire vive          |
 | cpu                  	| Nombre de CPU         |
 | hard_drive_gb        	| Taille du disque dur  |
-| script_copy_to_guest 	| Script à copier sur la machine:|
-|                       | Il est possible de copier toutes sortes de scripts: Python, Bash, PowerShell etc.|
+| script_copy_to_guest 	| Script à copier sur la machine: Il est possible de copier toutes sortes de scripts: Python, Bash, PowerShell etc.|
 | script_copy_dest     	| /tmp,                	|
 | command              	| /usr/bin/python3.5,  	|
 | command_args         	| /tmp/deb_demo.py    	|
