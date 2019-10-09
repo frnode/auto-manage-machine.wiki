@@ -3,3 +3,4 @@
 
 ### **Général**
 - [Accueil](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Accueil)
+- [Installation](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Installation)
