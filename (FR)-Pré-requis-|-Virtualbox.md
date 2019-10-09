@@ -7,3 +7,7 @@ Voici la liste des pré-requis pour travailler avec la plateforme de virtualisat
   - Les **VBoxGuestAdditions** doivent être installées sur la machine. Elles sont trouvable à l'aide des liens ci-dessus (_**VBoxGuestAdditions_VERSION.iso**_).
   
 - Pour finir, il faut définir les paramètres voulus dans `automanagemachine/config/config_vbox.ini` (voir [config_vbox.ini](#) pour une explication détaillée)
+
+***
+
+_Page suivante : [[#|#]]_
