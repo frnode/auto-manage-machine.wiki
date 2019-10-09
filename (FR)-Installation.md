@@ -1,6 +1,6 @@
 # Procédure d'installation/lancement
 * Cloner le dépôt `git clone https://github.com/frnode/auto-manage-machine.git`
-* Vérifier les [pré-requis](https://github.com/frnode/auto-manage-machine#requirements), puis ceux liés à votre plateforme
+* Vérifier les [pré-requis](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pr%C3%A9-requis), puis ceux liés à votre plateforme
 
   * [Virtualbox](#): 
   * [AWS](#): Non implémenté
