@@ -6,3 +6,6 @@
 - [Installation](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Installation)
 - [Pré-requis](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pré-requis)
   - [Virtualbox](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pré-requis-%7C-Virtualbox)
+- [Fichiers de configuration](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichiers-de-configuration)
+  - [config.ini](#)
+  - [config_vbox.ini](#)
