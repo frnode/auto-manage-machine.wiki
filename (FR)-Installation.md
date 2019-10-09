@@ -11,3 +11,7 @@
   * [AWS](#): Non implémenté
 
 * Pour finir, lancer le programme: `python3 automanagemachine/run.py`
+
+***
+
+_Page suivante : [[Pré-requis|(FR)-Pré-requis]]_
