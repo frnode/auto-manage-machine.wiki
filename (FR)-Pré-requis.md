@@ -7,4 +7,4 @@ Si vous rencontrez un problème sous d'autres configurations, vous pouvez le rap
 
 ***
 
-_Page suivante : [[#|(FR)-#]]_
+_Page suivante : [[#|#]]_
