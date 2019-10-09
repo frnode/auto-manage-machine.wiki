@@ -10,6 +10,10 @@
   * [Virtualbox](#): `config/config_vbox.ini`
   * [AWS](#): Non implémenté
 
+* Lancer l'installation des dépendances selon votre environnement: 
+  * **Windows**: `pip3 install -r requirements_win.txt`
+  * **Autres**: `pip3 install -r requirements_linux.txt`
+
 * Pour finir, lancer le programme: `python3 automanagemachine/run.py`
 
 ***
