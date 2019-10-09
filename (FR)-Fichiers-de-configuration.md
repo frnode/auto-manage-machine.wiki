@@ -1,5 +1,5 @@
 # Fonctionnement des fichiers de configuration
-Plusieurs fichiers de configuration sont disponibles, ils permettent de configurer l'application de manière général et aussi lié à la plateforme ou sera déployée la machine. 
+Plusieurs fichiers de configuration sont disponibles (sous forme de [.ini](https://fr.wikipedia.org/wiki/Fichier_INI)), ils permettent de configurer l'application de manière générale et aussi lié à la plateforme ou sera déployée la machine. 
 
 Voici les fichiers de configuration disponibles pour le momement:
 * [config.ini](#): Permet la configuration général de l'application.
