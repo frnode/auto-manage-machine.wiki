@@ -6,4 +6,4 @@ Voici la liste des pré-requis pour travailler avec la plateforme de virtualisat
 - Template de votre machine `.ova` qui doit ce trouver dans le dossier `automanagemachine/data/ova` 
   - Les **VBoxGuestAdditions** doivent être installées sur la machine. Elles sont trouvable à l'aide des liens ci-dessus (_**VBoxGuestAdditions_VERSION.iso**_).
   
-- Pour finir, il faut définir les paramètres voulus dans `config/config_vbox.ini` (voir [config_vbox.ini](#) pour une explication détaillée)
+- Pour finir, il faut définir les paramètres voulus dans `automanagemachine/config/config_vbox.ini` (voir [config_vbox.ini](#) pour une explication détaillée)
