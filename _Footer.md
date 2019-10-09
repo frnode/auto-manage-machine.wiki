@@ -1,0 +1,1 @@
+(c) 2019 - auto-manage-machine
