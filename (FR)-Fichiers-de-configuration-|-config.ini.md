@@ -1,1 +1,2 @@
-# Paramètres détaillés
+# config.ini
+## Paramètres détaillés
