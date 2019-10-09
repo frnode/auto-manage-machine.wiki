@@ -10,4 +10,4 @@
   * [Virtualbox](#): `config/config_vbox.ini`
   * [AWS](#): Non implémenté
 
-* Pour finir, lancer le programme à l'aide de la commande suivante: `python3 automanagemachine/run.py`
+* Pour finir, lancer le programme: `python3 automanagemachine/run.py`
