@@ -5,9 +5,9 @@
   * [**Virtualbox**](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pr%C3%A9-requis-%7C-Virtualbox)
   * [AWS](#): Non implémenté
 
-* Définissez les différentes options dans le fichier `config/config.ini` puis de le fichier lié à votre plateforme
+* Définissez les différentes options dans le fichier `automanagemachine/config/config.ini` puis de le fichier lié à votre plateforme
   
-  * [Virtualbox](#): `config/config_vbox.ini`
+  * [Virtualbox](#): `automanagemachine/config/config_vbox.ini`
   * [AWS](#): Non implémenté
 
 * Lancer l'installation des dépendances selon votre environnement: 
