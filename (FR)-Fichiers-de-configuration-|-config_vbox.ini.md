@@ -3,22 +3,35 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 
 ## Paramètres détaillés
 
-| Paramètre             | Description	        |
-|----------------------	|----------------------	|
-| **[app]**             |                       |
-| name                 	| Nom de l'application  |
-| version              	| Version de l'application |
-| **[machine]**         |                      	|
-| virtual_environment  	| Plateforme utilisée pour déployer la machine: [vbox](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pr%C3%A9-requis-%7C-Virtualbox)|
-| os                   	| Système d'exploitation|
-| name                 	| Nom de la machine     |
-| virtual_memory       	| Mémoire vive          |
-| cpu                  	| Nombre de CPU         |
-| hard_drive_gb        	| Taille du disque dur  |
-| script_copy_to_guest 	| Script à copier sur la machine: Il est possible de copier toutes sortes de scripts: Python, Bash, PowerShell etc.|
-| script_copy_dest     	| Destination où le script `script_copy_to_guest` est copié. Par exemple `/tmp` |
-| command              	| Interpréteur utilisé pour lancer la commande. Par exemple: `/usr/bin/python3.5` |
-| command_args         	| Arguments de la commande. Par exemple `/tmp/deb_demo.py`|
-| command_wait_time    	| Temps d'attente avant de lancer la commande. Le système d'exploitation doit avoir le temps de démarrer|
-| username             	| Nom d'utilisateur. Si [vbox](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pr%C3%A9-requis-%7C-Virtualbox) est utilisé comme plateforme, il faut définir ici le nom d'utilisateur défini dans le système d'exploitation du modèle `.OVA` |
-| password             	| Mot de passe. Si [vbox](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pr%C3%A9-requis-%7C-Virtualbox) est utilisé comme plateforme, il faut définir ici le nom d'utilisateur défini dans le système d'exploitation du modèle `.OVA`                 	|
+| Paramètre             | Description                         |
+|-----------------------|-------------------------------------|
+| **[machine]**         |                                     |
+| memory_balloon_size   | Ballon de mémoire. Voir [ici](http://www.vfrank.org/2013/09/18/understanding-vmware-ballooning/)           |
+| cpu_execution_cap     | Seuil maximal en pourcentage d'utilisation d'un processeur                                                               |
+| ova                                                          	| Debian98_64_08102019.ova,                                         	|
+| ova_appliance_name                                           	| Debian98_64_08102019,                                             	|
+| network_attachement_type                                     	| 2,                                                                	|
+| network_attachement_slot                                     	| 0,                                                                	|
+| network_bridged_interface                                    	| default,                                                          	|
+| network_internal_network                                     	| intnet,                                                           	|
+| network_host_only_interface                                  	| ,                                                                 	|
+| network_host_only_interface_enable_type                      	| 1,                                                                	|
+| network_host_only_interface_static_ip_config_ip_address      	| 192.80.1.1,                                                       	|
+| network_host_only_interface_static_ip_config_network_mask    	| 255.255.0.0,                                                      	|
+| network_host_only_interface_static_ip_config_v6_ip_address   	| ,                                                                 	|
+| network_host_only_interface_static_ip_config_v6_network_mask 	| ,                                                                 	|
+| network_host_only_interface_dhcp_enable                      	| 1,                                                                	|
+| network_host_only_interface_dhcp_ip_address                  	| 192.80.1.2,                                                       	|
+| network_host_only_interface_dhcp_network_mask                	| 255.255.0.0,                                                      	|
+| network_host_only_interface_dhcp_lower_ip_address            	| 192.80.1.20,                                                      	|
+| network_host_only_interface_dhcp_upper_ip_address            	| 192.80.1.40,                                                      	|
+| network_generic_driver                                       	| default_generic_driver_name,                                      	|
+| network_nat_network_name                                     	| default_nat_network,                                              	|
+| network_nat_network                                          	| 10.0.8.0\/24                                                      	|
+| },                                                           	|                                                                   	|
+| sdk_virtualbox                                               	| {                                                                 	|
+| vbox_sdk                                                     	| latest,                                                           	|
+| vbox_url_latest_stable_version                               	| https:\/\/download.virtualbox.org\/virtualbox\/LATEST-STABLE.TXT, 	|
+| vbox_url_repo                                                	| https:\/\/download.virtualbox.org\/virtualbox\/                   	|
+| }                                                            	|                                                                   	|
+| }                                                            	|                                                                   	|
