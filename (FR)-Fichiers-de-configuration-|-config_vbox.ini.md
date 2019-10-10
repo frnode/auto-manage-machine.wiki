@@ -22,21 +22,21 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 | `network_bridged_interface` | Si `network_attachement_type` est définie à `2`. Vous devez définir le nom de l'interface à utiliser ici. _Sous Windows: `ipconfig /all` et copiez le champ "description" de la carte concernée_. Si vous définissez la valeur "default" ou vide, la première carte réseau du système d'exploitation sera définie|
 | `network_internal_network` | Si `network_attachement_type` est définie à `3`. Définissez le nom du réseau interne via lequel les machines communiquent (inclut également la communication avec l'hôte) |
 | `network_host_only_interface` | Si `network_attachement_type` est définie à `4`. Définir la carte à utiliser (commence généralement par "VirtualBox Host-Only Ethernet Adapter"). _Sous Windows: `ipconfig /all` et copiez le champ "description" de la carte concernée_ OU _mettre "" (vide) pour en créer une nouvelle carte_ |
-|`network_host_only_interface_enable  _type`| Si `network_attachement_type` est définie à `4` et que `network_host_only_interface` est vide. Permet de définir le type de configuration IP de la nouvelle carte créée: |
+|`network_host_only_interface_enable  _type`| Si `network_attachement_type` est définie à `4` et que `network_host_only_interface` est `vide`. Permet de définir le type de configuration IP de la nouvelle carte créée: |
 ||`1` = Statique IPv4|
 ||`2` = Statique IPv6|
 ||`3` = Auto|
-| `network_host_only_interface_static_ip` _(+)_ | Si `network_attachement_type` est définie à `4` et que `network_host_only_interface` est vide. Paramètres disponibles: |
-|_(+)_ _`_config_ip_address`_| Si `network_host_only_interface_enable_type` est définie sur "IPv4" (1). Définir l'adresse IPv4 de la carte |
-|_(+)_ _`_config_network_mask`_| Si `network_host_only_interface_enable_type` "IPv4" (1). Définir le masque réseau IPv4 |
-|_(+)_ _`_config_v6_ip_address`_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir l'adresse IPv6 de la carte |
-|_(+)_ _`_static_ip_config_v6_network_mask`_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir le masque réseau IPv6|
-| `network_host_only_interface_dhcp` | 1,                 |
-|__enable_||
-|__ip_address_|192.80.1.2|
-|__network_mask_| 255.255.0.0,   |
-|__lower_ip_address_| 192.80.1.20,   |
-|__upper_ip_address_| 192.80.1.40,   |
+| `network_host_only_interface_static_ip` _(+)_ | Si `network_attachement_type` est définie à `4` et que `network_host_only_interface` est `vide`. Paramètres disponibles: |
+|_(+)_ _`_config_ip_address`_| Si `network_host_only_interface_enable_type` est définie sur `1`. Définir l'adresse IPv4 de la carte |
+|_(+)_ _`_config_network_mask`_| Si `network_host_only_interface_enable_type` est définie sur `1`. Définir le masque réseau IPv4 |
+|_(+)_ _`_config_v6_ip_address`_ | Si `network_host_only_interface_enable_type` est définie sur `2`. Définir l'adresse IPv6 de la carte |
+|_(+)_ _`_static_ip_config_v6_network_mask`_ | Si `network_host_only_interface_enable_type` est définie sur `2`. Définir le masque réseau IPv6|
+| `network_host_only_interface_dhcp` _(+)_ | Si `network_attachement_type` est définie à `4` et que `network_host_only_interface` est `vide`. |
+|_(+)_ _`_enable`_||
+|_(+)_ _`_ip_address`_|192.80.1.2|
+|_(+)_ _`_network_mask`_| 255.255.0.0,   |
+|_(+)_ _`_lower_ip_address`_| 192.80.1.20,   |
+|_(+)_ _`_upper_ip_address`_| 192.80.1.40,   |
 | network_generic_driver| default_generic_driver_name|
 | network_nat_network_name| default_nat_network|
 | network_nat_network| 10.0.8.0\/24|
