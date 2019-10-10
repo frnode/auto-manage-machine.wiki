@@ -42,5 +42,5 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 | network_nat_network | Adressage réseau pour un réseau nouvellement créé. Exemple: `10.0.8.0/24` |
 | **[sdk_virtualbox]** | |
 | vbox_sdk| Version de Virtualbox a utilisée. Il est possible de définir une version spécifique par exemple: `6.0.12` sinon pour obtenir la dernière version définir la valeur: `latest` |
-| vbox_url_latest_stable_version| URL permettant d'obtenir la dernière version de Virtualbox. Il est recommandé de laisser la valeur par défaut: `https://download.virtualbox.org/virtualbox/LATEST -STABLE.TXT` |
+| vbox_url_latest_stable_version| URL permettant d'obtenir la dernière version de Virtualbox. Il est recommandé de laisser la valeur par défaut: `https://download.virtualbox.org/virtualbox/LATES  T-STABLE.TXT` |
 | vbox_url_repo | URL permettant de télécharger le SDK de Virtualbox. Il est recommandé de laisser la valeur par défaut: `https://download.virtualbox.org/virtualbox/`|                                           
