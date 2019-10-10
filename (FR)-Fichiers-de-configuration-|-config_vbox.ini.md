@@ -31,11 +31,12 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 |__config_network_mask_| Si `network_host_only_interface_enable_type` "IPv4" (1). Définir le masque réseau IPv4 |
 |__config_v6_ip_address_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir l'adresse IPv6 de la carte |
 |__static_ip_config_v6_network_mask_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir le masque réseau IPv6|
-| network_host_only_interface_dhcp_enable| 1,                 |
-| network_host_only_interface_dhcp_ip_address 192.80.1.2,    |
-| network_host_only_interface_dhcp_network_mask| 255.255.0.0,   |
-| network_host_only_interface_dhcp_lower_ip_address| 192.80.1.20,   |
-| network_host_only_interface_dhcp_upper_ip_address| 192.80.1.40,   |
+| network_host_only_interface_dhcp| 1,                 |
+|__enable_||
+|__ip_address_|192.80.1.2|
+|__network_mask_| 255.255.0.0,   |
+|__lower_ip_address_| 192.80.1.20,   |
+|__upper_ip_address_| 192.80.1.40,   |
 | network_generic_driver| default_generic_driver_name|
 | network_nat_network_name| default_nat_network|
 | network_nat_network| 10.0.8.0\/24|
