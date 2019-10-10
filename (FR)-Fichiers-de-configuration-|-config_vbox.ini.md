@@ -18,20 +18,20 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 ||`4` = Hôte seulement|
 ||`5` = Générique|
 ||`6` = Réseau NAT|
-| network_attachement_slot| Emplacement de la carte dans Virtualbox `(0-3)`|
-| network_bridged_interface|Si vous utilisez une interface de type "Ponté" (2). Vous devez définir le nom de l'interface à utiliser ici. _Sous Windows: `ipconfig /all` et copiez le champ "description" de la carte concernée_. Si vous définissez la valeur "default" ou vide, la première carte réseau du système d'exploitation sera définie|
-|network_internal_network| Si vous utilisez une interface de type "Interne" (3). Définissez le nom du réseau interne via lequel les machines communiquent (inclut également la communication avec l'hôte) |
-|network_host_only_interface|Si vous utilisez une interface de type "Hôte seulement" (4). Définir la carte à utiliser (commence généralement par "VirtualBox Host-Only Ethernet Adapter"). _Sous Windows: `ipconfig /all` et copiez le champ "description" de la carte concernée_ OU _mettre "" (vide) pour en créer une nouvelle carte_ |
-| network_host_only_interface_enable_type| Si vous utilisez une interface de type "Hôte seulement" (4) et que `network_host_only_interface` est vide. Permet de définir le type de configuration IP de la nouvelle carte créée: |
+| `network_attachement_slot` | Emplacement de la carte dans Virtualbox `(0-3)`|
+| `network_bridged_interface` |Si vous utilisez une interface de type "Ponté" (2). Vous devez définir le nom de l'interface à utiliser ici. _Sous Windows: `ipconfig /all` et copiez le champ "description" de la carte concernée_. Si vous définissez la valeur "default" ou vide, la première carte réseau du système d'exploitation sera définie|
+| `network_internal_network` | Si vous utilisez une interface de type "Interne" (3). Définissez le nom du réseau interne via lequel les machines communiquent (inclut également la communication avec l'hôte) |
+| `network_host_only_interface` |Si vous utilisez une interface de type "Hôte seulement" (4). Définir la carte à utiliser (commence généralement par "VirtualBox Host-Only Ethernet Adapter"). _Sous Windows: `ipconfig /all` et copiez le champ "description" de la carte concernée_ OU _mettre "" (vide) pour en créer une nouvelle carte_ |
+| `network_host_only_interface_enable_type` | Si vous utilisez une interface de type "Hôte seulement" (4) et que `network_host_only_interface` est vide. Permet de définir le type de configuration IP de la nouvelle carte créée: |
 ||`1` = Statique IPv4|
 ||`2` = Statique IPv6|
 ||`3` = Auto|
 | `network_host_only_interface_static_ip` _(+)_ | Si vous utilisez une interface de type "Hôte seulement" (4). Paramètres disponibles: |
-|__config_ip_address_| Si `network_host_only_interface_enable_type` est définie sur "IPv4" (1). Définir l'adresse IPv4 de la carte |
-|__config_network_mask_| Si `network_host_only_interface_enable_type` "IPv4" (1). Définir le masque réseau IPv4 |
-|__config_v6_ip_address_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir l'adresse IPv6 de la carte |
-|__static_ip_config_v6_network_mask_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir le masque réseau IPv6|
-| network_host_only_interface_dhcp| 1,                 |
+|_`_config_ip_address`_| Si `network_host_only_interface_enable_type` est définie sur "IPv4" (1). Définir l'adresse IPv4 de la carte |
+|_`_config_network_mask`_| Si `network_host_only_interface_enable_type` "IPv4" (1). Définir le masque réseau IPv4 |
+|_`_config_v6_ip_address`_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir l'adresse IPv6 de la carte |
+|_`_static_ip_config_v6_network_mask`_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir le masque réseau IPv6|
+| `network_host_only_interface_dhcp` | 1,                 |
 |__enable_||
 |__ip_address_|192.80.1.2|
 |__network_mask_| 255.255.0.0,   |
