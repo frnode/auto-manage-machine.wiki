@@ -22,9 +22,12 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 | network_bridged_interface|Si vous utilisez une interface de type "Ponté" (2). Vous devez définir le nom de l'interface à utiliser ici. _Sous Windows: `ipconfig /all` et copiez le champ "description" de la carte concernée_. Si vous définissez la valeur "default" ou vide, la première carte réseau du système d'exploitation sera définie|
 |network_internal_network| Si vous utilisez une interface de type "Interne" (3). Définissez le nom du réseau interne via lequel les machines communiquent (inclut également la communication avec l'hôte) |
 |network_host_only_interface|Si vous utilisez une interface de type "Hôte seulement" (4). Définir la carte à utiliser (commence généralement par "VirtualBox Host-Only Ethernet Adapter"). _Sous Windows: `ipconfig /all` et copiez le champ "description" de la carte concernée_ OU _mettre "" (vide) pour en créer une nouvelle carte_ |
-| network_host_only_interface_enable_type| 1,|
-| network_host_only_interface_static_ip      	||
-|__config_ip_address_|192.80.1.1|
+| **network_host_only_interface_enable_type**| Si vous utilisez une interface de type "Hôte seulement" (4) et que `network_host_only_interface` est vide. Permet de définir le type de configuration IP de la nouvelle carte créée: |
+||`1` = Statique IPv4|
+||`2` = Statique IPv6|
+||`3` = Auto|
+| network_host_only_interface_static_ip      	| Si vous utilisez une interface de type "Hôte seulement" (4). Paramètres disponibles: |
+|__config_ip_address_| Si le type d'interface est définie sur "IPv4" (1). Définir l'adresse IP de la carte |
 |__config_network_mask_| 255.255.0.0|
 |__config_v6_ip_address_   	| ,        |
 |__static_ip_config_v6_network_mask_ 	| ,        |
