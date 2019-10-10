@@ -3,7 +3,7 @@
 
 ### **Usually**
 - [Home](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Home)
-- [Installation](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Installation)
+- [Installation](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Installation)
 - [Prerequisites](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Prerequisites)
   - [Virtualbox](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Prerequisites-%7C-Virtualbox)
 - [Configuration files](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Configuration-files)
