@@ -15,7 +15,7 @@ _Allows the general configuration of the application._
 | `virtual_memory`       	| RAM (in megabytes)         |
 | `cpu`                  	| Number of CPUs         |
 | `hard_drive_gb`        	| Hard disk size (Not implemented)  |
-| `script_copy_to_guest` 	| Script to copy on the machine: It is possible to copy all kinds of scripts: Python, Bash, PowerShell etc. |
+| `script_copy_to_guest` 	| Script to copy on the machine: It is possible to copy all kinds of scripts: Python, Bash, PowerShell etc. Must be found in `automanagemachine/data/scripts` |
 | `script_copy_dest`     	| Destination where the script `script_copy_to_guest` is copied. For example `/tmp` |
 | `command`              	| Interpreter used to initiate the command. For example: `/usr/bin/python3.5` |
 | `command_args`         	| Arguments of the execution command. For example `/tmp/deb_demo.py`. Warning: to pass several arguments it is imperative to make a line break. Example for: `ls /home` the parameter must include `ls` _linefeed_ `/home` |
