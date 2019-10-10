@@ -6,19 +6,19 @@ _Allows the general configuration of the application._
 | Parameter             | Description	        |
 |----------------------	|----------------------	|
 | **[app]**             |                       |
-| `name`                 	| Nom de l'application  |
-| `version`              	| Version de l'application |
+| `name`                 	| Name of the application  |
+| `version`              	| Application version |
 | **[machine]**         |                      	|
-| `virtual_environment`  	| Plateforme utilisée pour déployer la machine: [vbox](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pr%C3%A9-requis-%7C-Virtualbox)|
-| `os`                   	| Système d'exploitation|
-| `name`                 	| Nom de la machine     |
-| `virtual_memory`       	| Mémoire vive (en mégaoctets)         |
-| `cpu`                  	| Nombre de CPU         |
-| `hard_drive_gb`        	| Taille du disque dur (Non implémenté)  |
-| `script_copy_to_guest` 	| Script à copier sur la machine: Il est possible de copier toutes sortes de scripts: Python, Bash, PowerShell etc.|
-| `script_copy_dest`     	| Destination où le script `script_copy_to_guest` est copié. Par exemple `/tmp` |
-| `command`              	| Interpréteur utilisé pour lancer la commande. Par exemple: `/usr/bin/python3.5` |
-| `command_args`         	| Arguments de la commande. Par exemple `/tmp/deb_demo.py`. Attention: pour passer plusieurs arguments il est impératif de faire un retour à la ligne. Exemple pour: `ls /home` le paramètre devra comprendre `ls` _saut de ligne_ `/home` |
-| `command_wait_time`    	| Temps d'attente avant de lancer la commande. Le système d'exploitation doit avoir le temps de démarrer|
-| `username`             	| Nom d'utilisateur. Si _virtual_environment_ est définie sur _vbox_, il faut définir ici le nom d'utilisateur défini dans le système d'exploitation du modèle `.OVA` |
-| `password`             	| Mot de passe. Si _virtual_environment_ est définie sur _vbox_, il faut définir ici le nom d'utilisateur défini dans le système d'exploitation du modèle `.OVA`                 	|
+| `virtual_environment`  	| Platform used to deploy the machine: [vbox](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Prerequisites-%7C-Virtualbox) |
+| `os`                   	| Operating system |
+| `name`                 	| Name of the machine     |
+| `virtual_memory`       	| RAM (in megabytes)         |
+| `cpu`                  	| Number of CPUs         |
+| `hard_drive_gb`        	| Hard disk size (Not implemented)  |
+| `script_copy_to_guest` 	| Script to copy on the machine: It is possible to copy all kinds of scripts: Python, Bash, PowerShell etc. |
+| `script_copy_dest`     	| Destination where the script `script_copy_to_guest` is copied. For example `/tmp` |
+| `command`              	| Interpreter used to initiate the command. For example: `/usr/bin/python3.5` |
+| `command_args`         	| Arguments of the execution command. For example `/tmp/deb_demo.py`. Warning: to pass several arguments it is imperative to make a line break. Example for: `ls /home` the parameter must include `ls` _linefeed_ `/home` |
+| `command_wait_time`    	| Waiting time before starting the command. The operating system must have time to boot |
+| `username`             	| User name. If _virtual_environment_ is set to _vbox_, the user name defined in the operating system of the `.OVA` model must be defined here |
+| `password`             	| Password. If _virtual_environment_ is set to _vbox_, the user name defined in the operating system of the `.OVA` model must be defined here |
