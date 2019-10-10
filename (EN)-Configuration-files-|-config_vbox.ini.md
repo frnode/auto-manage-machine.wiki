@@ -42,5 +42,5 @@ _Allows configuration for a machine deployed under [Virtualbox](https://github.c
 | network_nat_network | Network addressing for a newly created network. Example: `10.0.8.8.0/24` |
 | **[sdk_virtualbox]** | |
 | vbox_sdk| Virtualbox version used. It is possible to define a specific version for example: `6.0.12` otherwise to get the last version define the value: `latest` |
-| vbox_url_latest_stable_version| URL permettant d'obtenir la dernière version de Virtualbox. Il est recommandé de laisser la valeur par défaut: `https://download.virtualbox.org/virtualbox/LATES  T-STABLE.TXT` |
-| vbox_url_repo | URL permettant de télécharger le SDK de Virtualbox. Il est recommandé de laisser la valeur par défaut: `https://download.virtualbox.org/virtualbox/`|                                           
+| vbox_url_latest_stable_version| URL to get the latest version of Virtualbox. It is recommended to leave the default value: `https://download.virtualbox.org/virtualbox/LATES T-STABLE.TXT`. |
+| vbox_url_repo | URL to download the Virtualbox SDK. It is recommended to leave the default value: `https://download.virtualbox.org/virtualbox/` |                                           
