@@ -32,7 +32,7 @@ _Allows configuration for a machine deployed under [Virtualbox](https://github.c
 |_(+)_ _`_config_v6_ip_address`_ | If `network_host_only_only_interface_enable_type` is set to `2`. Define the IPv6 address of the card |
 |_(+)_ _`_static_ip_config_v6_network_mask`_ | If `network_host_only_only_interface_enable_type` is set to `2`. Define the IPv6 network mask |
 | `network_host_only_interface_dhcp` _(+)_ | If `network_attachment_type` is set to `4` and `network_host_only_interface` is `empty` |
-|_(+)_ _`_enable`_| Enable DHCP |
+|_(+)_ _`_enable`_| Enable DHCP `(0-1)` |
 |_(+)_ _`_ip_address`_| DHCP IP address |
 |_(+)_ _`_network_mask`_| DHCP Network Mask |
 |_(+)_ _`_lower_ip_address`_| Address distributed - Start |
