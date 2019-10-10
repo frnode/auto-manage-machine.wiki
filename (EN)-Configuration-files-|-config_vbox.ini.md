@@ -21,7 +21,7 @@ _Allows configuration for a machine deployed under [Virtualbox](https://github.c
 | `network_attachement_slot` |  Location of the card in Virtualbox `(0-3)` |
 | `network_bridged_interface` | If `network_attachment_type` is set to `2`. You must define the name of the interface to be used here. _Under Windows: `ipconfig /all` and copy the "description" field of the concerned card_. If you set the value "default" or empty, the first network card of the operating system will be set |
 | `network_internal_network` | If `network_attachment_type` is set to `3`. Define the name of the internal network through which the machines communicate (also includes communication with the host) |
-| `network_host_only_interface` | If `network_attachment_type` is set to `4`. Define the card to use (usually starts with "VirtualBox Host-Only Ethernet Adapter"). Under Windows: `ipconfig /all` and copy the "description" field of the concerned card_ OR _ _put "" (empty) to create a new card_ |
+| `network_host_only_interface` | If `network_attachment_type` is set to `4`. Define the card to use (usually starts with "VirtualBox Host-Only Ethernet Adapter"). _Under Windows: `ipconfig /all` and copy the "description" field of the concerned card_ OR _ _put "" (empty) to create a new card_ |
 |`network_host_only_interface_enable  _type`| If `network_attachment_type` is set to `4` and `network_host_only_interface` is `empty`. Allows you to define the IP configuration type of the new card created: |
 ||`1` = Static IPv4|
 ||`2` = Static IPv6|
