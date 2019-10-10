@@ -5,4 +5,4 @@ Here are the configuration files available for the momement:
 * [config.ini](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Configuration-files-%7C-config.ini): Allows the general configuration of the application.
 
 _Platform-specific configuration files:_
-* [config_vbox.ini](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Configuration-files-%7C-config_vbox.ini): Permet la configuration pour une machine déployée sous [Virtualbox](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Prerequisites-%7C-Virtualbox)
+* [config_vbox.ini](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Configuration-files-%7C-config_vbox.ini): Allows configuration for a machine deployed under [Virtualbox](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Prerequisites-%7C-Virtualbox)
