@@ -10,7 +10,7 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 | cpu_execution_cap     | Seuil maximal en pourcentage d'utilisation du processeur `(0-100)`|
 | ova                                                          	| Fichier modèle (doit être présent dans le dossier `automanagemachine/data/ova`. Par exemple: `Modèle.ova`|
 | ova_appliance_name                                           	| Nom du modèle, défini à l'export du modèle `.OVA`                                             	|
-| **network_attachement_type**| Type d'adaptateur réseau: 
+| network_attachement_type| Type d'adaptateur réseau: 
 ||`0` = Pas d'adaptateur|
 ||`1` = NAT|
 ||`2` = Ponté|
