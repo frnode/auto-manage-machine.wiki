@@ -6,11 +6,11 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 | Paramètre             | Description                         |
 |-----------------------|-------------------------------------|
 | **[machine]**         |                                     |
-| memory_balloon_size   | Ballon de mémoire `(en mégaoctets)`. Voir [ici](http://www.vfrank.org/2013/09/18/understanding-vmware-ballooning/)|
-| cpu_execution_cap     | Seuil maximal en pourcentage d'utilisation du processeur `(0-100)`|
-| ova                                                          	| Fichier modèle (doit être présent dans le dossier `automanagemachine/data/ova`. Par exemple: `Modèle.ova`|
-| ova_appliance_name                                           	| Nom du modèle, défini à l'export du modèle `.OVA`                                             	|
-| network_attachement_type| Type d'adaptateur réseau: 
+| `memory_balloon_size`   | Ballon de mémoire `(en mégaoctets)`. Voir [ici](http://www.vfrank.org/2013/09/18/understanding-vmware-ballooning/)|
+| `cpu_execution_cap`| Seuil maximal en pourcentage d'utilisation du processeur `(0-100)`|
+| `ova` | Fichier modèle (doit être présent dans le dossier `automanagemachine/data/ova`. Par exemple: `Modèle.ova`|
+| `ova_appliance_name`| Nom du modèle, défini à l'export du modèle `.OVA`                                             	|
+| `network_attachement_type` | Type d'adaptateur réseau: 
 ||`0` = Pas d'adaptateur|
 ||`1` = NAT|
 ||`2` = Ponté|
@@ -26,7 +26,7 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 ||`1` = Statique IPv4|
 ||`2` = Statique IPv6|
 ||`3` = Auto|
-| **network_host_only_interface_static_ip** | Si vous utilisez une interface de type "Hôte seulement" (4). Paramètres disponibles: |
+| `network_host_only_interface_static_ip` _(+)_ | Si vous utilisez une interface de type "Hôte seulement" (4). Paramètres disponibles: |
 |__config_ip_address_| Si `network_host_only_interface_enable_type` est définie sur "IPv4" (1). Définir l'adresse IPv4 de la carte |
 |__config_network_mask_| Si `network_host_only_interface_enable_type` "IPv4" (1). Définir le masque réseau IPv4 |
 |__config_v6_ip_address_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir l'adresse IPv6 de la carte |
