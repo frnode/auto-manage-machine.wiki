@@ -9,6 +9,7 @@
 - [Configuration files](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Configuration-files)
   - [config.ini](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Configuration-files-%7C-config.ini)
   - [config_vbox.ini](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Configuration-files-%7C-config_vbox.ini)
+- [Logs file](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Logs-file)
 
 # **Français**
 ![](https://user-images.githubusercontent.com/17091613/66562738-8c9b0900-eb5c-11e9-8f33-3df62a4d9b3d.png)
@@ -21,3 +22,4 @@
 - [Fichiers de configuration](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichiers-de-configuration)
   - [config.ini](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichiers-de-configuration-%7C-config.ini)
   - [config_vbox.ini](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichiers-de-configuration-%7C-config_vbox.ini)
+- [Fichier log](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichier-log)
