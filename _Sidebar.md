@@ -2,7 +2,7 @@
 ![](https://user-images.githubusercontent.com/17091613/66562959-059a6080-eb5d-11e9-83b2-60c4f460aabf.png)
 
 ### **Usually**
-- [Home](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Accueil)
+- [Home](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Home)
 - [Installation](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Installation)
 - [Prerequisites](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pré-requis)
   - [Virtualbox](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pré-requis-%7C-Virtualbox)
