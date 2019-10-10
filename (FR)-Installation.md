@@ -4,7 +4,7 @@
 
   * [**Virtualbox**](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pr%C3%A9-requis-%7C-Virtualbox)
 
-* Définissez les différentes options dans le fichier `automanagemachine/config/config.ini` puis de le fichier lié à votre plateforme
+* Définissez les différentes options dans le fichier `automanagemachine/config/config.ini` puis dans le fichier lié à votre plateforme
   
   * [Virtualbox](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichiers-de-configuration-%7C-config_vbox.ini): `automanagemachine/config/config_vbox.ini`
 
