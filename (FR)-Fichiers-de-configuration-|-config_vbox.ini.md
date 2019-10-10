@@ -32,13 +32,13 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 |_(+)_ _`_config_v6_ip_address`_ | Si `network_host_only_interface_enable_type` est définie sur `2`. Définir l'adresse IPv6 de la carte |
 |_(+)_ _`_static_ip_config_v6_network_mask`_ | Si `network_host_only_interface_enable_type` est définie sur `2`. Définir le masque réseau IPv6|
 | `network_host_only_interface_dhcp` _(+)_ | Si `network_attachement_type` est définie à `4` et que `network_host_only_interface` est `vide`. |
-|_(+)_ _`_enable`_||
-|_(+)_ _`_ip_address`_|192.80.1.2|
-|_(+)_ _`_network_mask`_| 255.255.0.0,   |
-|_(+)_ _`_lower_ip_address`_| 192.80.1.20,   |
-|_(+)_ _`_upper_ip_address`_| 192.80.1.40,   |
-| network_generic_driver| default_generic_driver_name|
-| network_nat_network_name| default_nat_network|
+|_(+)_ _`_enable`_| Activer le DHCP |
+|_(+)_ _`_ip_address`_| Adresse IP du DHCP |
+|_(+)_ _`_network_mask`_| Masque réseau du DHCP |
+|_(+)_ _`_lower_ip_address`_| Adresse distribuée - Début |
+|_(+)_ _`_upper_ip_address`_| Adresse distribuée - Fin |
+| `network_generic_driver` | Si `network_attachement_type` est définie à `5`. Nom du driver générique utilisé |
+| `network_nat_network_name` | Si `network_attachement_type` est définie à `6`. Nom du réseau NAT à utiliser (trouvable sur Virtualbox > Fichiers > Paramètres... > Réseau ) |
 | network_nat_network| 10.0.8.0\/24|
 | },                                                           	|             |
 | sdk_virtualbox| {           |
