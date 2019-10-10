@@ -38,8 +38,8 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 |_(+)_ _`_lower_ip_address`_| Adresse distribuée - Début |
 |_(+)_ _`_upper_ip_address`_| Adresse distribuée - Fin |
 | `network_generic_driver` | Si `network_attachement_type` est définie à `5`. Nom du driver générique utilisé |
-| `network_nat_network_name` | Si `network_attachement_type` est définie à `6`. Nom du réseau NAT à utiliser (trouvable sur Virtualbox > Fichiers > Paramètres... > Réseau ) |
-| network_nat_network| 10.0.8.0\/24|
+| `network_nat_network_name` | Si `network_attachement_type` est définie à `6`. Nom du réseau NAT à utiliser (_trouvable sur Virtualbox > Fichiers > Paramètres... > Réseau_). Si il n'existe pas il sera créé à l'aide du paramètre `network_nat_network` |
+| network_nat_network | Adressage réseau pour un réseau nouvellement créé. Exemple: `10.0.8.0/24` |
 | },                                                           	|             |
 | sdk_virtualbox| {           |
 | vbox_sdk| latest,     |
