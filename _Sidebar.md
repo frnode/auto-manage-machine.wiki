@@ -4,11 +4,11 @@
 ### **Usually**
 - [Home](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Home)
 - [Installation](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Installation)
-- [Prerequisites](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pré-requis)
-  - [Virtualbox](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Pré-requis-%7C-Virtualbox)
-- [Configuration files](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichiers-de-configuration)
-  - [config.ini](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichiers-de-configuration-%7C-config.ini)
-  - [config_vbox.ini](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichiers-de-configuration-%7C-config_vbox.ini)
+- [Prerequisites](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Prerequisites)
+  - [Virtualbox](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Prerequisites-%7C-Virtualbox)
+- [Configuration files](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Configuration-files)
+  - [config.ini](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Configuration-files-%7C-config.ini)
+  - [config_vbox.ini](https://github.com/frnode/auto-manage-machine/wiki/(EN)-Configuration-files-%7C-config_vbox.ini)
 
 # **Français**
 ![](https://user-images.githubusercontent.com/17091613/66562738-8c9b0900-eb5c-11e9-8f33-3df62a4d9b3d.png)
