@@ -19,10 +19,10 @@ _Allows configuration for a machine deployed under [Virtualbox](https://github.c
 ||`5` = Generic |
 ||`6` = NAT network |
 | `network_attachement_slot` |  Location of the card in Virtualbox `(0-3)` |
-| `network_bridged_interface` | Si `network_attachement_type` est définie à `2`. Vous devez définir le nom de l'interface à utiliser ici. _Sous Windows: `ipconfig /all` et copiez le champ "description" de la carte concernée_. Si vous définissez la valeur "default" ou vide, la première carte réseau du système d'exploitation sera définie|
-| `network_internal_network` | Si `network_attachement_type` est définie à `3`. Définissez le nom du réseau interne via lequel les machines communiquent (inclut également la communication avec l'hôte) |
-| `network_host_only_interface` | Si `network_attachement_type` est définie à `4`. Définir la carte à utiliser (commence généralement par "VirtualBox Host-Only Ethernet Adapter"). _Sous Windows: `ipconfig /all` et copiez le champ "description" de la carte concernée_ OU _mettre "" (vide) pour en créer une nouvelle carte_ |
-|`network_host_only_interface_enable  _type`| Si `network_attachement_type` est définie à `4` et que `network_host_only_interface` est `vide`. Permet de définir le type de configuration IP de la nouvelle carte créée: |
+| `network_bridged_interface` | If `network_attachment_type` is set to `2`. You must define the name of the interface to be used here. _Under Windows: `ipconfig /all` and copy the "description" field of the concerned card_. If you set the value "default" or empty, the first network card of the operating system will be set |
+| `network_internal_network` | If `network_attachment_type` is set to `3`. Define the name of the internal network through which the machines communicate (also includes communication with the host) |
+| `network_host_only_interface` | If `network_attachment_type` is set to `4`. Define the card to use (usually starts with "VirtualBox Host-Only Ethernet Adapter"). Under Windows: `ipconfig /all` and copy the "description" field of the concerned card_ OR _ _put "" (empty) to create a new card_ |
+|`network_host_only_interface_enable  _type`| If `network_attachment_type` is set to `4` and `network_host_only_interface` is `empty`. Allows you to define the IP configuration type of the new card created: |
 ||`1` = Statique IPv4|
 ||`2` = Statique IPv6|
 ||`3` = Auto|
