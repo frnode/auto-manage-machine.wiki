@@ -27,10 +27,10 @@ _Permet la configuration pour une machine déployée sous [Virtualbox](https://g
 ||`2` = Statique IPv6|
 ||`3` = Auto|
 | network_host_only_interface_static_ip      	| Si vous utilisez une interface de type "Hôte seulement" (4). Paramètres disponibles: |
-|__config_ip_address_| Si le type d'interface est définie sur "IPv4" (1). Définir l'adresse IP de la carte |
-|__config_network_mask_| 255.255.0.0|
-|__config_v6_ip_address_   	| ,        |
-|__static_ip_config_v6_network_mask_ 	| ,        |
+|__config_ip_address_| Si `network_host_only_interface_enable_type` est définie sur "IPv4" (1). Définir l'adresse IPv4 de la carte |
+|__config_network_mask_| Si `network_host_only_interface_enable_type` "IPv4" (1). Définir le masque réseau IPv4 |
+|__config_v6_ip_address_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir l'adresse IPv6 de la carte |
+|__static_ip_config_v6_network_mask_ | Si `network_host_only_interface_enable_type` est définie sur "IPv6" (2). Définir le masque réseau IPv6|
 | network_host_only_interface_dhcp_enable| 1,                 |
 | network_host_only_interface_dhcp_ip_address 192.80.1.2,    |
 | network_host_only_interface_dhcp_network_mask| 255.255.0.0,   |
