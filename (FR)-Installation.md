@@ -7,7 +7,7 @@
 
 * Définissez les différentes options dans le fichier `automanagemachine/config/config.ini` puis de le fichier lié à votre plateforme
   
-  * [Virtualbox](#): `automanagemachine/config/config_vbox.ini`
+  * [Virtualbox](https://github.com/frnode/auto-manage-machine/wiki/(FR)-Fichiers-de-configuration-%7C-config_vbox.ini): `automanagemachine/config/config_vbox.ini`
   * [AWS](#): Non implémenté
 
 * Lancer l'installation des dépendances selon votre environnement: 
